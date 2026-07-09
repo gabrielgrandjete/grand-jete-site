@@ -551,6 +551,22 @@
     .logo-icon{height:24px;}
   }
 
+  @media (max-width: 560px){
+    .header-inner{
+      flex-wrap:wrap;
+      row-gap:12px;
+      padding:18px 20px;
+    }
+    nav.primary{
+      width:100%;
+      justify-content:flex-end;
+    }
+    .btn-outline{
+      font-size:12px;
+      padding:9px 18px;
+    }
+  }
+
   @media (prefers-reduced-motion: reduce){
     html{scroll-behavior:auto;}
     .leap-path{animation:none !important; stroke-dashoffset:0 !important;}
