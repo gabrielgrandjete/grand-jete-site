@@ -1,0 +1,23 @@
+# Grand Jeté
+
+> Grand Jeté é uma boutique de estratégia e gestão para empresas em expansão. Prepara a liderança para operar com método — sem depender do fundador — através de quatro frentes: estrutura de gestão, gestão financeira estratégica, estruturação legal e estratégia de crescimento e captação.
+
+## Site
+
+- [Página inicial](https://grandjete.com.br/): visão geral da boutique, manifesto da marca (a metáfora do Grand Jeté no ballet clássico), diagnóstico dos gargalos comuns em empresas em expansão, os quatro pilares de atuação, o método de emancipação em quatro fases, e formulário de contato para solicitar uma reunião estratégica.
+
+## Seções da página inicial
+
+- [A Boutique](https://grandjete.com.br/#boutique): a proposta de valor central — desenvolver a maturidade de gestão da liderança, não substituí-la.
+- [Pilares](https://grandjete.com.br/#pilares): as quatro frentes de atuação — Estrutura de Gestão, Gestão Financeira Estratégica, Estruturação Legal Estratégica, Estratégia de Crescimento e Captação.
+- [O Método](https://grandjete.com.br/#metodo): as quatro fases do método — Diagnóstico, Co-Construção, Aculturação, Emancipação.
+- [Contato](https://grandjete.com.br/#captacao): formulário para solicitar uma reunião estratégica.
+
+## Provocações
+
+- [Provocações](https://grandjete.com.br/provocacoes/): listagem de reflexões diretas sobre os gargalos que travam o crescimento de empresas em expansão.
+- [O fundador não é a empresa (mesmo que pareça)](https://grandjete.com.br/provocacoes/o-fundador-nao-e-a-empresa/): sobre por que a centralização operacional que parece controle é, na prática, o maior risco estrutural de um negócio em crescimento.
+
+## Notes
+
+- Site em português (pt-BR), voltado a empresas brasileiras em fase de expansão/profissionalização.
